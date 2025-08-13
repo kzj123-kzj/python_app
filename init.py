@@ -21,3 +21,7 @@ u1=user.User()
 #DAO.user.addUserAttribute("user", "gender", "varchar(10)")
 DAO.user.addUserAttribute("user", "createdtime", "datetime")
 DAO.user.addUserAttribute("user", "updatedtime", "datetime")
+
+
+
+print(123123)
